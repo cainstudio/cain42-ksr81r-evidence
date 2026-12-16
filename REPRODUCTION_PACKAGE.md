@@ -1,6 +1,6 @@
 # Independent reproduction package — KSR-81R
 
-**Status:** published 2026-12-08 · updated 2026-12-15 · **1 signed external live frozen-engine reproduction attestation verified (`11/11`)** (raw bundle upload pending on Zenodo) + 1 earlier unsigned reported re-run · **0 Class-E independent scientific replications**.
+**Status:** published 2026-12-08 · updated 2026-12-15 · **1 signed external live frozen-engine reproduction attestation verified (`11/11`)** (raw bundle upload pending on Zenodo) + 1 earlier unsigned reported re-run.
 
 The public evidence record in this repository proves the sealed record is intact.
 It does not let an outsider execute the engine. The standalone kit does:
